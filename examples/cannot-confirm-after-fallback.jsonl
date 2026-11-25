@@ -1,0 +1,11 @@
+{"at":0,"kind":"profile","record":{"profile":"p","version":2,"actions":{"orbit":{"critical":false,"needs":["continuous"]},"freeze":{"critical":true,"needs":["confirm"]}}}}
+{"at":1,"kind":"open","record":{"profile":"p","client":"c","connection":"stream1","version":2,"transport":"stream","features":["continuous","confirm"]}}
+{"at":2,"kind":"act","record":{"connection":"stream1","id":"take","action":"freeze"}}
+{"at":3,"kind":"update","record":{"id":"take","state":"preview","value":"t"}}
+{"at":4,"kind":"update","record":{"id":"take","state":"final","final_id":"f1","value":"T"}}
+{"at":5,"kind":"switch","record":{"client":"c","connection":"poll1","transport":"poll","features":[]}}
+{"at":6,"kind":"ack","record":{"connection":"poll1","final_id":"f1"}}
+{"at":7,"kind":"act","record":{"connection":"stream1","id":"take","action":"freeze"}}
+{"at":8,"kind":"inspect","record":{"client":"c"}}
+{"at":9,"kind":"switch","record":{"client":"c","connection":"poll2","transport":"poll","features":["confirm"]}}
+{"at":10,"kind":"ack","record":{"connection":"poll2","final_id":"f1"}}

@@ -1,0 +1,9 @@
+{"at":0,"kind":"profile","record":{"profile":"p","version":1,"actions":{"filter":{"critical":true,"needs":["confirm"]},"read":{"critical":false,"needs":[]}}}}
+{"at":1,"kind":"open","record":{"profile":"p","client":"c","connection":"x","version":1,"transport":"poll","features":["confirm"]}}
+{"at":2,"kind":"act","record":{"connection":"x","id":"old","action":"filter"}}
+{"at":3,"kind":"retire","record":{"profile":"p","version":1,"action":"filter"}}
+{"at":4,"kind":"act","record":{"connection":"x","id":"new","action":"filter"}}
+{"at":5,"kind":"act","record":{"connection":"x","id":"state","action":"read"}}
+{"at":6,"kind":"update","record":{"id":"old","state":"final","final_id":"f2","value":"settled"}}
+{"at":7,"kind":"ack","record":{"connection":"x","final_id":"f2"}}
+{"at":8,"kind":"inspect","record":{"client":"c"}}
